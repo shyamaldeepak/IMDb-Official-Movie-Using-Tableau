@@ -1,5 +1,10 @@
 # IMDb-Official-Movie-Using-Tableau
 
+## Business intelligence portfolio overview
+
+This team project explores movie ratings and audience engagement through nine Tableau worksheets. Vote counts are used as an engagement proxy, not as a direct measure of revenue or unique viewers. Genre and release-year comparisons can help identify audience patterns, while differences in sample size and movie age should be considered when interpreting results.
+
+
 # IMDb Official Movie Analysis Using Tableau
 
 This repository contains a Tableau-based Business Intelligence project that analyzes IMDb movie data to understand rating trends and audience popularity across genres and release years.
